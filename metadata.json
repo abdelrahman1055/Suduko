@@ -1,0 +1,6 @@
+{
+  "name": "سودوكو",
+  "description": "لعبة سودوكو احترافية أوفلاين بالعربي المصري والإنجليزي مع أنماط 9×9 و6×6 وKiller Sudoku والتحدي اليومي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
